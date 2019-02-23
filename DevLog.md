@@ -3,7 +3,8 @@ Feb 06, 2019: by Jackson
 2. Added the swagger for APIs control
 
 Feb 23: by Jackson 
-Got 70% APIs work:
+
+* Got 70% APIs work:
 
 * GET http://service/author/posts?page=4&size=50 **100% works**
 * GET http://service/author/posts?page=4 **100% works**
