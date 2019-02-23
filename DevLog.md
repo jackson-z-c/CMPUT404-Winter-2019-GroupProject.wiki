@@ -12,8 +12,8 @@ Got 70% APIs work:
 * GET http://service/posts/{post_id}/comments?page=4&size=40 **100% works**
 * POST http://service/posts/{POST_ID}/comments **100% works**
 * GET http://service/author/<authorid>/friends/<authorid2> **not yet implemented**
-* POST to http://service/author/<authorid>/friends **not yet implemented **
-* POST to http://service/posts/{POST_ID}  **100% works**
+* POST http://service/author/<authorid>/friends **not yet implemented**
+* POST http://service/posts/{POST_ID}  **100% works**
 * GET http://service/posts/{POST_ID} **100% works**
 * POST http://service/friendrequest **100% works**
 * GET http://service/author/{id} **100% works**
