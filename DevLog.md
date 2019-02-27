@@ -18,3 +18,7 @@ Feb 23: by Jackson
 * GET http://service/posts/{POST_ID}   **Done! 100% works**
 * POST http://service/friendrequest   **Done! 100% works**
 * GET http://service/author/{userid}   **Done! 100% works**
+
+Feb 26 by Jackson:
+
+Moved our images folder to Amazon S3 storage! 
