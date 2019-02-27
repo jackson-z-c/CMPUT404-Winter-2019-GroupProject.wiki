@@ -21,4 +21,4 @@ Feb 23: by Jackson
 
 Feb 26 by Jackson:
 
-Moved our images folder to Amazon S3 storage! 
+Successfully moved our media/images folder to Amazon S3 storage!!! Yeah~~~
