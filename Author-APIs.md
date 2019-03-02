@@ -105,3 +105,10 @@ pass
   ]
 }
 ```
+
+* method: DELETE
+pass
+* code: 
+
+
+###  Endpoint: https://myblog-cool.herokuapp.com/myBlog/author/{user_id}/posts/
