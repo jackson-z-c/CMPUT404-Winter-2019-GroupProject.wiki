@@ -14,7 +14,6 @@
  via: 1.1 vegur 
  x-frame-options: SAMEORIGIN 
 ```
-
 * Response body:
 ```
 {
@@ -69,7 +68,6 @@ pass
  via: 1.1 vegur 
  x-frame-options: SAMEORIGIN 
 ```
-
 * Response body:
 ```
 {
@@ -82,3 +80,28 @@ pass
 ```
 
 * method: PUT
+* code: HTTP 200 OK
+* Response headers:
+```
+ allow: GET, PUT, DELETE, HEAD, OPTIONS 
+ connection: keep-alive 
+ content-length: 81 
+ content-type: application/json 
+ date: Sat, 02 Mar 2019 22:58:04 GMT 
+ server: gunicorn/19.9.0 
+ vary: Accept, Cookie 
+ via: 1.1 vegur 
+ x-frame-options: SAMEORIGIN 
+
+```
+* Response body:
+```
+{
+  "displayName": [
+    "This field is required."
+  ],
+  "host": [
+    "This field is required."
+  ]
+}
+```
