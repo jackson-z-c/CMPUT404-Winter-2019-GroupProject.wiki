@@ -80,7 +80,7 @@ pass
 ```
 
 * method: PUT
-* code: HTTP 200 OK
+* code: HTTP 400 Error: Bad Request
 * Response headers:
 ```
  allow: GET, PUT, DELETE, HEAD, OPTIONS 
