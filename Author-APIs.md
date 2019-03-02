@@ -40,3 +40,9 @@
     ]
 }
 ```
+
+###  Endpoint: https://myblog-cool.herokuapp.com/myBlog/author/{user_id1}/friends/{user_id2}/
+pass
+
+###  Endpoint: https://myblog-cool.herokuapp.com/myBlog/author/{user_id}/
+
