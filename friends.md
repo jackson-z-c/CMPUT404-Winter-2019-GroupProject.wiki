@@ -1,5 +1,5 @@
 # Endpoint: /myBlog/friends/{user_id}/
-## Method: GET POST PUT DELETE
+## Method: GET
 ### Response body:
 ```
 {
