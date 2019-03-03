@@ -1,1 +1,1 @@
-1
+/myBlog/friends/{user_id}/
