@@ -52,4 +52,11 @@
 }
 ```
 
+# Endpoint: /myBlog/posts/{postid}/comments/
+## Method: GET POST
+### Response body:
+```
+
+```
+
 
