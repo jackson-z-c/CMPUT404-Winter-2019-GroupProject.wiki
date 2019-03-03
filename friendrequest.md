@@ -1,3 +1,3 @@
-# Endpoint: /myBlog/author/posts/
-## Method: GET
+# Endpoint: /myBlog/friendrequest/
+## Method: GET POST PUT DELETE
 ### Response body:
