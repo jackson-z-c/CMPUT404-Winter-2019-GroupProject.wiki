@@ -1,1 +1,1 @@
-1
+# /myBlog/friendrequest/
