@@ -2,7 +2,7 @@
 ## Method: GET/POST/PUT/DELETE
 ### Response body:
 ```
-**GET** http://localhost:8000/myBlog/friendrequest/`
+GET http://localhost:8000/myBlog/friendrequest/`
 [
     {
         "id": "ff666a1f-3c48-42bd-a7a4-4c21bb73d33e",
@@ -19,7 +19,7 @@
     }
 ]
 
-**POST** http://localhost:8000/myBlog/friendrequest/
+POST http://localhost:8000/myBlog/friendrequest/
 {	"query":"friendrequest",
 	"author": {
 		"id":"http://127.0.0.1:5454/author/e97c4520-5027-4bc5-b81c-1f43276a650e",
