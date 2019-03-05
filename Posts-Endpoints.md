@@ -11,9 +11,8 @@ POST http://localhost:8000/myBlog/posts/
         "description": "test",
         "unlisted": false
     }
-```
-### Response body:
-```
+
+#200 OK
 {
     "query": "addPost",
     "success": true,
