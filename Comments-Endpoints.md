@@ -46,9 +46,16 @@ POST http://localhost:8000/myBlog/posts/77b8536d-725c-4072-b062-7a3a9da20c4b/com
 	}
 }
 
+# 200 OK
 {
-    "query": "addComment",
-    "success": true,
-    "message": "Comment Added"
+	"query": "addComment",
+        "success":true,
+        "message":"Comment Added"
+}
+# 403 Forbidden
+{
+	"query": "addComment",
+        "success":false,
+        "message":"Comment not allowed"
 }
 ```
