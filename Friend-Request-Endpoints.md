@@ -1,8 +1,9 @@
 # Endpoint: /myBlog/friendrequest/
-## Method: GET/POST/PUT/DELETE
+## Method: GET POST PUT DELETE
 ### Response body:
 ```
 GET http://localhost:8000/myBlog/friendrequest/`
+
 [
     {
         "id": "ff666a1f-3c48-42bd-a7a4-4c21bb73d33e",
@@ -18,8 +19,10 @@ GET http://localhost:8000/myBlog/friendrequest/`
         "last_modified_time": "2019-03-03T18:22:07.461581-07:00"
     }
 ]
-
+```
+```
 POST http://localhost:8000/myBlog/friendrequest/
+
 {	"query":"friendrequest",
 	"author": {
 		"id":"http://127.0.0.1:5454/author/e97c4520-5027-4bc5-b81c-1f43276a650e",
@@ -36,4 +39,7 @@ POST http://localhost:8000/myBlog/friendrequest/
 	}
 }
 
+```
+```
+PUT and DELETE are for local using only
 ```
