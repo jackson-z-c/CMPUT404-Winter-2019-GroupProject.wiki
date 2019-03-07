@@ -1,4 +1,4 @@
-# Endpoint: /myBlog/author/<authorid>/friends/
+# Endpoint: /myBlog/author/{authorid}/friends/
 ## Method: GET
 ### Response body:
 ```
