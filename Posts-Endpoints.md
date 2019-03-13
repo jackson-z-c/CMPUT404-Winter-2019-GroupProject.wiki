@@ -1,5 +1,6 @@
 # Endpoint: /myBlog/posts/
-## Method: GET POST
+## Method: GET,POST
+### Get all posts marked as public on the server
 ```
 GET /myBlog/posts/
 
@@ -43,6 +44,7 @@ GET /myBlog/posts/
                 },
                 ....
 ```
+### Make a new post
 ```
 POST http://localhost:8000/myBlog/posts/
 
@@ -65,8 +67,8 @@ POST http://localhost:8000/myBlog/posts/
 ```
 
 # Endpoint: /myBlog/posts/{postid}/
-## Method: GET PUT DELETE
-### Response body:
+## Method: GET,PUT,DELETE
+### Get/Update/Delete a specific post
 ```
 GET http://localhost:8000/myBlog/posts/9fb6cfb4-1768-4265-9150-1b73fe0daae5
 
@@ -147,7 +149,7 @@ Success deleted
 ```
 # Endpoint: /myBlog/author/posts/
 ## Method: GET
-### Response body:
+### Posts that are visible to the currently authenticated user
 ```
 GET "https://myblog-cool.herokuapp.com/myBlog/author/posts/"
 
@@ -186,7 +188,7 @@ GET "https://myblog-cool.herokuapp.com/myBlog/author/posts/"
 ```
 #  Endpoint: /myBlog/author/{user_id}/posts/
 ## Method: GET
-### Response body:
+### Get all publicly visible posts to current user
 ```
 GET "https://myblog-cool.herokuapp.com/myBlog/author/9fb6cfb4-1768-4265-9150-1b73fe0daae5/posts/" 
 
