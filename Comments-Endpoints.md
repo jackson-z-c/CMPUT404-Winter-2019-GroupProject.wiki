@@ -1,7 +1,7 @@
 
 # Endpoint: /myBlog/posts/{postid}/comments/
-## Method: GET POST
-### Response body:
+## Method: GET,POST
+### Get/POST comments of a post
 ```
 GET http://localhost:8000/myBlog/posts/37847751-5341-4cb8-8a87-8077a733ee95/comments/
 
