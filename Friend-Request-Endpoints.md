@@ -1,6 +1,6 @@
 # Endpoint: /myBlog/friendrequest/
-## Method: GET POST PUT DELETE
-### Response body:
+## Method: GET,POST,PUT,DELETE
+### Make a friend request
 
 ```
 POST http://localhost:8000/myBlog/friendrequest/
