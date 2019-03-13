@@ -1,7 +1,51 @@
 # Endpoint: /myBlog/posts/
-## Method: POST
+## Method: GET POST
+```
+GET /myBlog/posts/
+
+{
+    "query": "posts",
+    "count": 34,
+    "size": 50,
+    "posts": [
+        {
+            "title": "test20 public posts!",
+            "source": "http://localhost:8000/myBlog/posts/61a20a9f-9644-42be-9b99-e21c327d4c85",
+            "origin": "http://localhost:8000/myBlog/posts/61a20a9f-9644-42be-9b99-e21c327d4c85",
+            "description": "test20 public posts!",
+            "contentType": "text/plain",
+            "content": "test20 public posts!",
+            "author": {
+                "id": "87d26643-2eb5-41b6-a87c-b82885f665b9",
+                "displayName": "test20",
+                "url": "http://localhost:8000/myBlog/author/87d26643-2eb5-41b6-a87c-b82885f665b9",
+                "host": "http://localhost:8000",
+                "github": null
+            },
+            "categories": "test",
+            "count": 2,
+            "size": 50,
+            "next": "http://localhost:8000/myBlog/posts/61a20a9f-9644-42be-9b99-e21c327d4c85/comments",
+            "comments": [
+                {
+                    "id": "3e9775e7-9d33-4493-8e85-4bbb5e9197e7",
+                    "author": {
+                        "id": "87d26643-2eb5-41b6-a87c-b82885f665b9",
+                        "displayName": "test20",
+                        "url": "http://localhost:8000/myBlog/author/87d26643-2eb5-41b6-a87c-b82885f665b9",
+                        "host": "http://localhost:8000",
+                        "github": null
+                    },
+                    "postid": "61a20a9f-9644-42be-9b99-e21c327d4c85",
+                    "comment": "wow",
+                    "contentType": "text/plain",
+                    "published": "2019-03-11T21:03:51.913707-06:00"
+                },
+                ....
+```
 ```
 POST http://localhost:8000/myBlog/posts/
+
     {
         "title": "test Feb 26 test2",
         "content": "test1 content",
