@@ -12,4 +12,8 @@ GET "https://myblog-cool.herokuapp.com/myBlog/author/f8637b06-10db-4b0c-be24-5e2
   "github": null
 }
 ```
+```
+PUT, DELETE are local use only
+```
+
 
