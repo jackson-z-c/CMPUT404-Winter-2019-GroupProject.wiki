@@ -1,7 +1,8 @@
 # Endpoint: /myBlog/author/{user_id}/friends
-## Method: GET
-### Get friend list of a author
+## Method: GET, POST
 ```
+Get friend list of a author
+
 GET /myBlog/author/e97c4520-5027-4bc5-b81c-1f43276a650e/friends/
 
 {
@@ -15,6 +16,35 @@ GET /myBlog/author/e97c4520-5027-4bc5-b81c-1f43276a650e/friends/
     ]
 }
 ```
+```
+Ask a service if anyone in the list is a friend
+
+POST http://localhost:8000/myBlog/author/e97c4520-5027-4bc5-b81c-1f43276a650e/friends/
+
+{
+	"query":"friends",
+	"author":"http://localhost:8000/myBlog/author/e97c4520-5027-4bc5-b81c-1f43276a650e",
+	"authors": [
+	    "http127.0.0.1:8000/myBlog/author/d2dd9d8d-0fb2-4041-9f7a-287e8044a5fd",
+		"localhost:8000/myBlog/author/3b368f0a-0f18-405e-b57a-78489dfd5fcd",
+		"localhost:8000/myBlog/author/3b368f0a-0g18-405e-b57a-78489dfd5fcd",
+		"http127.0.0.1:8000/myBlog/author/3ddd9d8d-0fb2-4041-9f7a-287e8044a5fd"
+  	]
+}
+
+Response:
+
+{
+    "query": "friends",
+    "author": "http://localhost:8000/myBlog/author/e97c4520-5027-4bc5-b81c-1f43276a650e",
+    "authors": [
+        "http127.0.0.1:8000/myBlog/author/d2dd9d8d-0fb2-4041-9f7a-287e8044a5fd",
+        "localhost:8000/myBlog/author/3b368f0a-0f18-405e-b57a-78489dfd5fcd"
+    ]
+}
+```
+
+
 #  Endpoint: /myBlog/author/{user_id1}/friends/{user_id2}/
 ### Ask a service if anyone in the list is a friend
 ```
