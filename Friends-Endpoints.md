@@ -15,8 +15,8 @@ GET /myBlog/author/e97c4520-5027-4bc5-b81c-1f43276a650e/friends/
     ]
 }
 ```
-### Ask a service if anyone in the list is a friend
 #  Endpoint: /myBlog/author/{user_id1}/friends/{user_id2}/
+### Ask a service if anyone in the list is a friend
 ```
 Not yet implemented 
 ```
