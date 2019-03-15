@@ -1,8 +1,7 @@
 # Endpoint: /myBlog/author/{user_id}/friends
 ## Method: GET, POST
+### Get friend list of a author
 ```
-Get friend list of a author
-
 GET /myBlog/author/e97c4520-5027-4bc5-b81c-1f43276a650e/friends/
 
 {
@@ -16,9 +15,9 @@ GET /myBlog/author/e97c4520-5027-4bc5-b81c-1f43276a650e/friends/
     ]
 }
 ```
-```
-Ask a service if anyone in the list is a friend
 
+### Ask a service if anyone in the list is a friend
+```
 POST http://localhost:8000/myBlog/author/e97c4520-5027-4bc5-b81c-1f43276a650e/friends/
 
 {
@@ -46,7 +45,7 @@ Response:
 
 
 #  Endpoint: /myBlog/author/{user_id1}/friends/{user_id2}/
-### Ask a service if anyone in the list is a friend
+### Ask a service if two authors are friends
 ```
 Not yet implemented 
 ```
