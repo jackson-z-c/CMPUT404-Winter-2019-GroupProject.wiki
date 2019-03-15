@@ -188,7 +188,7 @@ GET "https://myblog-cool.herokuapp.com/myBlog/author/posts/"
 ```
 #  Endpoint: /myBlog/author/{user_id}/posts/
 ## Method: GET
-### Get all publicly visible posts to current user
+### Get all visible posts from {user_id} to current user
 ```
 GET "https://myblog-cool.herokuapp.com/myBlog/author/9fb6cfb4-1768-4265-9150-1b73fe0daae5/posts/" 
 
