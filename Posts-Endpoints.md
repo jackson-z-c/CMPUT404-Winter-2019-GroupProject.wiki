@@ -1,8 +1,8 @@
-# Endpoint: /myBlog/posts/
+# Endpoint: /service/posts/
 ## Method: GET,POST
 ### Get all posts marked as public on the server
 ```
-GET /myBlog/posts/
+GET /service/posts/
 
 {
     "query": "posts",
@@ -11,29 +11,29 @@ GET /myBlog/posts/
     "posts": [
         {
             "title": "test20 public posts!",
-            "source": "http://localhost:8000/myBlog/posts/61a20a9f-9644-42be-9b99-e21c327d4c85",
-            "origin": "http://localhost:8000/myBlog/posts/61a20a9f-9644-42be-9b99-e21c327d4c85",
+            "source": "http://localhost:8000/service/posts/61a20a9f-9644-42be-9b99-e21c327d4c85",
+            "origin": "http://localhost:8000/service/posts/61a20a9f-9644-42be-9b99-e21c327d4c85",
             "description": "test20 public posts!",
             "contentType": "text/plain",
             "content": "test20 public posts!",
             "author": {
                 "id": "87d26643-2eb5-41b6-a87c-b82885f665b9",
                 "displayName": "test20",
-                "url": "http://localhost:8000/myBlog/author/87d26643-2eb5-41b6-a87c-b82885f665b9",
+                "url": "http://localhost:8000/service/author/87d26643-2eb5-41b6-a87c-b82885f665b9",
                 "host": "http://localhost:8000",
                 "github": null
             },
             "categories": "test",
             "count": 2,
             "size": 50,
-            "next": "http://localhost:8000/myBlog/posts/61a20a9f-9644-42be-9b99-e21c327d4c85/comments",
+            "next": "http://localhost:8000/service/posts/61a20a9f-9644-42be-9b99-e21c327d4c85/comments",
             "comments": [
                 {
                     "id": "3e9775e7-9d33-4493-8e85-4bbb5e9197e7",
                     "author": {
                         "id": "87d26643-2eb5-41b6-a87c-b82885f665b9",
                         "displayName": "test20",
-                        "url": "http://localhost:8000/myBlog/author/87d26643-2eb5-41b6-a87c-b82885f665b9",
+                        "url": "http://localhost:8000/service/author/87d26643-2eb5-41b6-a87c-b82885f665b9",
                         "host": "http://localhost:8000",
                         "github": null
                     },
@@ -46,7 +46,7 @@ GET /myBlog/posts/
 ```
 ### Make a new post
 ```
-POST http://localhost:8000/myBlog/posts/
+POST http://localhost:8000/service/posts/
 
     {
         "title": "test Feb 26 test2",
@@ -66,11 +66,11 @@ POST http://localhost:8000/myBlog/posts/
 }
 ```
 
-# Endpoint: /myBlog/posts/{postid}/
+# Endpoint: /service/posts/{postid}/
 ## Method: GET,PUT,DELETE
 ### Get/Update/Delete a specific post
 ```
-GET http://localhost:8000/myBlog/posts/9fb6cfb4-1768-4265-9150-1b73fe0daae5
+GET http://localhost:8000/service/posts/9fb6cfb4-1768-4265-9150-1b73fe0daae5
 
 {
   "title": "test post",
@@ -82,7 +82,7 @@ GET http://localhost:8000/myBlog/posts/9fb6cfb4-1768-4265-9150-1b73fe0daae5
   "author": {
     "id": "f8637b06-10db-4b0c-be24-5e258bfcd4c4",
     "displayName": "test1",
-    "url": "https://myblog-cool.herokuapp.com/myBlog/author/f8637b06-10db-4b0c-be24-5e258bfcd4c4",
+    "url": "https://myblog-cool.herokuapp.com/service/author/f8637b06-10db-4b0c-be24-5e258bfcd4c4",
     "host": "https://myblog-cool.herokuapp.com",
     "github": null
   },
@@ -99,7 +99,7 @@ GET http://localhost:8000/myBlog/posts/9fb6cfb4-1768-4265-9150-1b73fe0daae5
 }
 ```
 ```
-PUT http://localhost:8000/myBlog/posts/37847751-5341-4cb8-8a87-8077a733ee95
+PUT http://localhost:8000/service/posts/37847751-5341-4cb8-8a87-8077a733ee95
 
 {
     "title": "testing PUT",
@@ -111,7 +111,7 @@ PUT http://localhost:8000/myBlog/posts/37847751-5341-4cb8-8a87-8077a733ee95
     "author": {
         "id": "e97c4520-5027-4bc5-b81c-1f43276a650e",
         "displayName": "test3",
-        "url": "2019-02-21 05:45:11.515561+00:00/myBlog/author/e97c4520-5027-4bc5-b81c-1f43276a650e",
+        "url": "2019-02-21 05:45:11.515561+00:00/service/author/e97c4520-5027-4bc5-b81c-1f43276a650e",
         "host": "2019-02-21 05:45:11.515561+00:00",
         "github": null
     },
@@ -125,7 +125,7 @@ PUT http://localhost:8000/myBlog/posts/37847751-5341-4cb8-8a87-8077a733ee95
             "author": {
                 "id": "4905ede0-3ace-4ca8-b7f0-e5ae85b53f9a",
                 "displayName": "test11",
-                "url": "/signup//myBlog/author/4905ede0-3ace-4ca8-b7f0-e5ae85b53f9a",
+                "url": "/signup//service/author/4905ede0-3ace-4ca8-b7f0-e5ae85b53f9a",
                 "host": "/signup/",
                 "github": null
             },
@@ -143,15 +143,15 @@ PUT http://localhost:8000/myBlog/posts/37847751-5341-4cb8-8a87-8077a733ee95
 }
 ```
 ```
-DELETE http://localhost:8000/myBlog/posts/37847751-5341-4cb8-8a87-8077a733ee95
+DELETE http://localhost:8000/service/posts/37847751-5341-4cb8-8a87-8077a733ee95
 
 Success deleted
 ```
-# Endpoint: /myBlog/author/posts/
+# Endpoint: /service/author/posts/
 ## Method: GET
 ### Posts that are visible to the currently authenticated user
 ```
-GET "https://myblog-cool.herokuapp.com/myBlog/author/posts/"
+GET "https://myblog-cool.herokuapp.com/service/author/posts/"
 
 {
     "query": "posts",
@@ -168,7 +168,7 @@ GET "https://myblog-cool.herokuapp.com/myBlog/author/posts/"
             "author": {
                 "id": "f8637b06-10db-4b0c-be24-5e258bfcd4c4",
                 "displayName": "test1",
-                "url": "https://myblog-cool.herokuapp.com/myBlog/author/f8637b06-10db-4b0c-be24-5e258bfcd4c4",
+                "url": "https://myblog-cool.herokuapp.com/service/author/f8637b06-10db-4b0c-be24-5e258bfcd4c4",
                 "host": "https://myblog-cool.herokuapp.com",
                 "github": null
             },
@@ -186,11 +186,11 @@ GET "https://myblog-cool.herokuapp.com/myBlog/author/posts/"
     ]
 }
 ```
-#  Endpoint: /myBlog/author/{user_id}/posts/
+#  Endpoint: /service/author/{user_id}/posts/
 ## Method: GET
 ### Get all visible posts from {user_id} to current user
 ```
-GET "https://myblog-cool.herokuapp.com/myBlog/author/9fb6cfb4-1768-4265-9150-1b73fe0daae5/posts/" 
+GET "https://myblog-cool.herokuapp.com/service/author/9fb6cfb4-1768-4265-9150-1b73fe0daae5/posts/" 
 
 {
   "query": "posts",
@@ -207,7 +207,7 @@ GET "https://myblog-cool.herokuapp.com/myBlog/author/9fb6cfb4-1768-4265-9150-1b7
       "author": {
         "id": "f8637b06-10db-4b0c-be24-5e258bfcd4c4",
         "displayName": "test1",
-        "url": "https://myblog-cool.herokuapp.com/myBlog/author/f8637b06-10db-4b0c-be24-5e258bfcd4c4",
+        "url": "https://myblog-cool.herokuapp.com/service/author/f8637b06-10db-4b0c-be24-5e258bfcd4c4",
         "host": "https://myblog-cool.herokuapp.com",
         "github": null
       },
