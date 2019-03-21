@@ -44,7 +44,7 @@ Response:
 ```
 
 
-#  Endpoint: /service/author/<authorid1>/friends/<service2>/author/<authorid2>
+#  Endpoint: /service/author/{authorid1}/friends/{service2}/author/{authorid2}
 ### Ask a service if two authors are friends
 ```
 GET /service/author/e97c4520-5027-4bc5-b81c-1f43276a650e/friends/127.0.0.1:8000/author/3b368f0a-0f18-405e-b57a-78489dfd5fcd
