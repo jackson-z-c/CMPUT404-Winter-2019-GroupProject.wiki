@@ -1,9 +1,9 @@
-# Endpoint: /myBlog/friendrequest/
+# Endpoint: /service/friendrequest/
 ## Method: GET,POST,PUT,DELETE
 ### Make a friend request
 
 ```
-POST http://localhost:8000/myBlog/friendrequest/
+POST http://localhost:8000/service/friendrequest/
 
 {	"query":"friendrequest",
 	"author": {
