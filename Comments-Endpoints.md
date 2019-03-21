@@ -1,9 +1,9 @@
 
-# Endpoint: /myBlog/posts/{postid}/comments/
+# Endpoint: /service/posts/{postid}/comments/
 ## Method: GET,POST
 ### Get/POST comments of a post
 ```
-GET http://localhost:8000/myBlog/posts/37847751-5341-4cb8-8a87-8077a733ee95/comments/
+GET http://localhost:8000/service/posts/37847751-5341-4cb8-8a87-8077a733ee95/comments/
 
 {
     "query": "comments",
@@ -15,7 +15,7 @@ GET http://localhost:8000/myBlog/posts/37847751-5341-4cb8-8a87-8077a733ee95/comm
             "author": {
                 "id": "4905ede0-3ace-4ca8-b7f0-e5ae85b53f9a",
                 "displayName": "test11",
-                "url": "/signup//myBlog/author/4905ede0-3ace-4ca8-b7f0-e5ae85b53f9a",
+                "url": "/signup/service/author/4905ede0-3ace-4ca8-b7f0-e5ae85b53f9a",
                 "host": "/signup/",
                 "github": null
             },
@@ -28,7 +28,7 @@ GET http://localhost:8000/myBlog/posts/37847751-5341-4cb8-8a87-8077a733ee95/comm
 }
 ```
 ```
-POST http://localhost:8000/myBlog/posts/77b8536d-725c-4072-b062-7a3a9da20c4b/comments/
+POST http://localhost:8000/service/posts/77b8536d-725c-4072-b062-7a3a9da20c4b/comments/
 
 {
 	"query": "addComment",
