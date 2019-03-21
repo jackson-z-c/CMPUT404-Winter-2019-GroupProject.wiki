@@ -22,3 +22,6 @@ Feb 23: by Jackson
 Feb 26 by Jackson:
 
 Successfully moved our media/images folder to Amazon S3 storage!!! Yeah~~~
+
+Mar 21 by Jackson:
+* GET http://service/author/{authorid}/friends/{authorid2}  **Done! 100% works**
