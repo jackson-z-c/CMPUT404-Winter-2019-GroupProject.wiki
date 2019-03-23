@@ -4,7 +4,7 @@
 
 ```
 GET http://localhost:8000/service/author/posts/?author_uuid=3b368f0a-0f18-405e-b57a-78489dfd5fcd
-
+{
     "query": "posts",
     "count": 976,
     "size": 50,
@@ -35,5 +35,9 @@ GET http://localhost:8000/service/author/posts/?author_uuid=3b368f0a-0f18-405e-b
             "visibleTo": "null",
             "unlisted": false
         },
-    
+        {
+            "title": "7000test3 public",
+            "source": "http://127.0.0.1:7000//service/posts/d0267417-8fe3-496a-aadf-5eb200d3cd48",
+           ....
+
 ```
