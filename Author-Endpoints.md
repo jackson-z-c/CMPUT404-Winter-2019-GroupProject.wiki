@@ -1,4 +1,4 @@
-# Endpoint: /myBlog/author/{user_id}/
+# Endpoint: /service/author/{user_id}/
 ## Method: GET,PUT, DELETE
 ### Profile API calls
 ```
