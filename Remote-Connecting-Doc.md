@@ -1,9 +1,16 @@
 # If you already connect to my server and want to get all posts available to your current user
-## Call this endpoint with the author uuid as a query parameter
-### http://{myserver}/service/author/posts/?author_uuid={current user uuid}
+## Call this endpoint with the author uuid as metadata called "X-UUID"
+### http://{myserver}/service/author/posts/
 
 ```
-GET http://localhost:8000/service/author/posts/?author_uuid=3b368f0a-0f18-405e-b57a-78489dfd5fcd
+GET http://localhost:8000/service/author/posts/
+
+---------------------------------------------------------------------------------------------------------
+Here in your code, you should probably add your current user UUID to request metadata by doing: 
+headers = {"X-UUID": str(current_user_uuid)}
+requests.get(url,headers=headers, auth= ...)
+---------------------------------------------------------------------------------------------------------
+
 {
     "query": "posts",
     "count": 976,
