@@ -1,5 +1,5 @@
 # If you already connect to my server and want to get all posts available to your current user
-## Endpoint: http://{myserver}/service/author/posts/
+## Endpoint: https://myblog-cool.herokuapp.com/service/author/posts/
 ## Methods: GET
 ### Call this endpoint with the author UUID as metadata called "X-UUID"
 ### One requirement is that your author endpoint (/service/author/) must be working. I will call this endpoint to verify the author UUID you passed to me
