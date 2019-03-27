@@ -1,5 +1,7 @@
 # If you already connect to my server and want to get all posts available to your current user
-## Call this endpoint with the author uuid as metadata called "X-UUID"
+## Call this endpoint with the author UUID as metadata called "X-UUID"
+## One requirement is that your author endpoint (/service/author/) must be working. I will call this endpoint to verify the author UUID you passed to me
+
 ### http://{myserver}/service/author/posts/
 
 ```
