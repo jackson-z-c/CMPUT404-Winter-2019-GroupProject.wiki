@@ -7,20 +7,19 @@ POST http://localhost:8000/service/friendrequest/
 
 {	"query":"friendrequest",
 	"author": {
-		"id":"e97c4520-5027-4bc5-b81c-1f43276a650e",
-		"host":"http://127.0.0.1:5454/",
-		"displayName":"Greg Johnson",
-        "url":"e97c4520-5027-4bc5-b81c-1f43276a650e"
+		"id":"http://127.0.0.1:8000/service/author/87d26643-2eb5-41b6-a87c-b82885f665b9",
+		"host":"http://127.0.0.1:8000/",
+		"displayName":"test20",
+                "url":"http://127.0.0.1:8000/service/author/87d26643-2eb5-41b6-a87c-b82885f665b9"
 	},
 	"friend": {
-		"id":"http://127.0.0.1:5454/author/2c0eff91-62ee-48f5-b8a5-f036817ed7da",
-		"host":"http://127.0.0.1:5454/",
-		"displayName":"Lara Croft",
-        "url":"http://127.0.0.1:5454/author/2c0eff91-62ee-48f5-b8a5-f036817ed7da"
+		"id":"http://127.0.0.1:8000/author/3b368f0a-0f18-405e-b57a-78489dfd5fcd",
+		"host":"http://127.0.0.1:8000/",
+		"displayName":"test7",
+                "url":"http://127.0.0.1:8000/author/3b368f0a-0f18-405e-b57a-78489dfd5fcd"
 
 	}
 }
-
 ```
 ```
 GET, PUT and DELETE are for local using only
