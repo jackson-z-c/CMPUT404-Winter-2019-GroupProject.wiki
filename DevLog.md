@@ -53,7 +53,7 @@ Mar 21 by Jackson:
 * ✔️ As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.
 * ✔️ As an author, I want un-befriend local and remote authors **(note: after remote un-befriend, please wait for about 1 second before refresh the other server's friend list page)**
 * ✔️ As an author, I want to be able to use my web-browser to manage my profile
-* ✔️ As an author, I want to be able to use my web-browser to manage/author my posts
+* ✔️ As an author, I want to be able to use my web-browser to manage/author my posts **(note: to delete/edit your post, please go to "My Posts" at the right up corner and click the post you want to edit, edit/delete the post by clicking the pencil or trash icon)**
 * ✔️ As a server admin, I want to be able add, modify, and remove authors.
 * ✔️ As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server
 * ✔️ As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
