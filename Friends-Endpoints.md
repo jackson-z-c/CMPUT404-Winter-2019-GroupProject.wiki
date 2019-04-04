@@ -2,43 +2,40 @@
 ## Method: GET, POST
 ### Get friend list of a author
 ```
-GET /service/author/e97c4520-5027-4bc5-b81c-1f43276a650e/friends/
+GET https://my-blog-2.herokuapp.com/service/author/6f010c3a-5bd2-408f-925c-8a95e972105f/friends/
 
 {
     "query": "friends",
     "authors": [
-        "http://localhost:8000/service/author/87d26643-2eb5-41b6-a87c-b82885f665b9",
-        "http://localhost:8000/service/author/d36cc45b-6082-4e1c-b4d7-3215abba851a",
-        "http://localhost:8000/service/author/2c0eff91-62ee-48f5-b8a5-f036817ed7da",
-        "localhost:8000/service/author/3b368f0a-0f18-405e-b57a-78489dfd5fcd",
-        "https://myblog-cool.herokuapp.com/service/author/8c7f9dcd-93ae-460e-9448-8dc6f1d3fa16"
+        "https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d",
+        "https://myblog-cool.herokuapp.com/service/author/a83e75e7-f708-446b-8d7e-abd847c192ba"
     ]
 }
 ```
 
 ### Ask a service if anyone in the list is a friend
 ```
-POST http://localhost:8000/service/author/e97c4520-5027-4bc5-b81c-1f43276a650e/friends/
+POST https://my-blog-2.herokuapp.com/service/author/6f010c3a-5bd2-408f-925c-8a95e972105f/friends/
 
 {
-	"query":"friends",
-	"author":"http://localhost:8000/service/author/e97c4520-5027-4bc5-b81c-1f43276a650e",
-	"authors": [
-	    "http127.0.0.1:8000/service/author/d2dd9d8d-0fb2-4041-9f7a-287e8044a5fd",
-		"localhost:8000/service/author/3b368f0a-0f18-405e-b57a-78489dfd5fcd",
-		"localhost:8000/service/author/3b368f0a-0g18-405e-b57a-78489dfd5fcd",
-		"http127.0.0.1:8000/service/author/3ddd9d8d-0fb2-4041-9f7a-287e8044a5fd"
-  	]
+    "query":"friends",
+    "author":"http://localhost:8000/service/author/e97c4520-5027-4bc5-b81c-1f43276a650e",
+    "authors": [
+        "http127.0.0.1:8000/service/author/d2dd9d8d-0fb2-4041-9f7a-287e8044a5fd",
+        "localhost:8000/service/author/3b368f0a-0f18-405e-b57a-78489dfd5fcd",
+        "https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d",
+        "https://myblog-cool.herokuapp.com/service/author/a83e75e7-f708-446b-8d7e-abd847c192ba"
+    ]
 }
 
 Response:
 
 {
     "query": "friends",
-    "author": "http://localhost:8000/service/author/e97c4520-5027-4bc5-b81c-1f43276a650e",
+    "author": "https://my-blog-2.herokuapp.com/service/author/6f010c3a-5bd2-408f-925c-8a95e972105f",
     "authors": [
-        "http127.0.0.1:8000/service/author/d2dd9d8d-0fb2-4041-9f7a-287e8044a5fd",
-        "localhost:8000/service/author/3b368f0a-0f18-405e-b57a-78489dfd5fcd"
+        "https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d",
+        "https://myblog-cool.herokuapp.com/service/author/a83e75e7-f708-446b-8d7e-abd847c192ba"
     ]
 }
 ```
@@ -47,14 +44,14 @@ Response:
 #  Endpoint: /service/author/{authorid1}/friends/{service2}/author/{authorid2}
 ### Ask a service if two authors are friends
 ```
-GET /service/author/e97c4520-5027-4bc5-b81c-1f43276a650e/friends/127.0.0.1:8000/author/3b368f0a-0f18-405e-b57a-78489dfd5fcd
+GET https://my-blog-2.herokuapp.com/service/author/6f010c3a-5bd2-408f-925c-8a95e972105f/friends/myblog-cool.herokuapp.com/author/902f61fd-9513-49cf-9722-17d40230976d
 
 {
     "query": "friends",
     "authors": [
-        "http://localhost:8000/service/author/e97c4520-5027-4bc5-b81c-1f43276a650e",
-        "http://localhost:8000/service/author/3b368f0a-0f18-405e-b57a-78489dfd5fcd"
+        "https://my-blog-2.herokuapp.com/service/author/6f010c3a-5bd2-408f-925c-8a95e972105f",
+        "https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d"
     ],
-    "friends": false
+    "friends": true
 }
 ```
