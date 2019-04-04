@@ -3,25 +3,24 @@
 ### Make a friend request
 
 ```
-POST http://localhost:8000/service/friendrequest/
+POST https://my-blog-2.herokuapp.com/service/friendrequest/
 
-{	"query":"friendrequest",
-	"author": {
-		"id":"87d26643-2eb5-41b6-a87c-b82885f665b9",
-		"host":"http://127.0.0.1:8000/",
-		"displayName":"test20",
-                "url":"http://127.0.0.1:8000/service/author/87d26643-2eb5-41b6-a87c-b82885f665b9"
-	},
-	"friend": {
-		"id":"3b368f0a-0f18-405e-b57a-78489dfd5fcd",
-		"host":"http://127.0.0.1:8000/",
-		"displayName":"test7",
-                "url":"http://127.0.0.1:8000/service/author/3b368f0a-0f18-405e-b57a-78489dfd5fcd"
+{   "query":"friendrequest",
+    "author": {
+        "id":"https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d",
+        "host":"https://myblog-cool.herokuapp.com/",
+        "displayName":"Jackson2",
+        "url": "https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d"
+    },
+    "friend": {
+        "id":"https://my-blog-2.herokuapp.com/service/author/6f010c3a-5bd2-408f-925c-8a95e972105f",
+        "host":"https://my-blog-2.herokuapp.com/",
+        "displayName":"2ndJackson2",
+        "url":"https://my-blog-2.herokuapp.com/service/author/6f010c3a-5bd2-408f-925c-8a95e972105f"
 
-	}
+    }
 }
 
-Last modified date: 2019-03-30 Upon the TA feedback
 ```
 ```
 GET, PUT and DELETE are for local using only
