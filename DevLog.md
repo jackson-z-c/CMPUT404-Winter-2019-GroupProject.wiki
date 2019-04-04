@@ -51,7 +51,7 @@ Mar 21 by Jackson:
 * ✔️ As an author, I want to befriend local authors
 * ✔️ As an author, I want to befriend remote authors
 * ✔️ As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.
-* ✔️ As an author, I want un-befriend local and remote authors (note: after remote un-befriend, please wait for about 1 second before refresh the other server's friend list page)
+* ✔️ As an author, I want un-befriend local and remote authors **(note: after remote un-befriend, please wait for about 1 second before refresh the other server's friend list page)**
 * ✔️ As an author, I want to be able to use my web-browser to manage my profile
 * ✔️ As an author, I want to be able to use my web-browser to manage/author my posts
 * ✔️ As a server admin, I want to be able add, modify, and remove authors.
