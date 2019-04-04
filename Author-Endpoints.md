@@ -2,14 +2,14 @@
 ## Method: GET,PUT, DELETE
 ### Profile API calls
 ```
-GET "https://myblog-cool.herokuapp.com/service/author/f8637b06-10db-4b0c-be24-5e258bfcd4c4/" 
+GET "https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d/" 
 
 {
-  "id": "f8637b06-10db-4b0c-be24-5e258bfcd4c4",
-  "displayName": "test1",
-  "url": "https://myblog-cool.herokuapp.com/service/author/f8637b06-10db-4b0c-be24-5e258bfcd4c4",
-  "host": "https://myblog-cool.herokuapp.com",
-  "github": null
+    "id": "902f61fd-9513-49cf-9722-17d40230976d",
+    "displayName": "Jackson2",
+    "url": "https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d",
+    "host": "https://myblog-cool.herokuapp.com/",
+    "github": "https://github.com/Zhipeng-Chang/"
 }
 ```
 ```
