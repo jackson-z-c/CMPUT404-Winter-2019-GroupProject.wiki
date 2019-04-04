@@ -4,7 +4,8 @@
 
 ```
 POST https://my-blog-2.herokuapp.com/service/friendrequest/
-(author/friend id filed accpet both url and uuid)
+(author/friend id field accepts both URL and UUID)
+
 {   "query":"friendrequest",
     "author": {
         "id":"https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d",
