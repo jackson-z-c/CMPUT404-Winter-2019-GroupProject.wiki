@@ -2,46 +2,78 @@
 ## Method: GET,POST
 ### Get all posts marked as public on the server
 ```
-GET /service/posts/
+GET https://myblog-cool.herokuapp.com/service/posts/
 
 {
     "query": "posts",
-    "count": 34,
+    "count": 29,
     "size": 50,
     "posts": [
         {
-            "title": "test20 public posts!",
-            "source": "http://localhost:8000/service/posts/61a20a9f-9644-42be-9b99-e21c327d4c85",
-            "origin": "http://localhost:8000/service/posts/61a20a9f-9644-42be-9b99-e21c327d4c85",
-            "description": "test20 public posts!",
+            "title": "Jackson0 public post",
+            "source": "https://myblog-cool.herokuapp.com/service/posts/470597d9-b51b-4aea-981d-0d7eec9a6256",
+            "origin": "https://myblog-cool.herokuapp.com/service/posts/470597d9-b51b-4aea-981d-0d7eec9a6256",
+            "description": "Jackson0 public post",
             "contentType": "text/plain",
-            "content": "test20 public posts!",
+            "content": "Jackson0 public post",
             "author": {
-                "id": "87d26643-2eb5-41b6-a87c-b82885f665b9",
-                "displayName": "test20",
-                "url": "http://localhost:8000/service/author/87d26643-2eb5-41b6-a87c-b82885f665b9",
-                "host": "http://localhost:8000",
+                "id": "f6ea3270-3e4d-4547-9ee6-8def7f1fe01a",
+                "displayName": "Jackson0",
+                "url": "https://myblog-cool.herokuapp.com/service/author/f6ea3270-3e4d-4547-9ee6-8def7f1fe01a",
+                "host": "https://myblog-cool.herokuapp.com/",
+                "github": "https://github.com/Zhipeng-Chang/"
+            },
+            "categories": "test",
+            "count": 0,
+            "size": 50,
+            "next": "https://myblog-cool.herokuapp.com/service/posts/470597d9-b51b-4aea-981d-0d7eec9a6256/comments",
+            "comments": [],
+            "published": "2019-04-04T00:20:13.994774-06:00",
+            "id": "470597d9-b51b-4aea-981d-0d7eec9a6256",
+            "visibility": "PUBLIC",
+            "visibleTo": "null",
+            "unlisted": false
+        },
+        {
+            "title": "from 2ndJackson2",
+            "source": "https://my-blog-2.herokuapp.com/service/posts/36e3f299-1976-44c6-9324-6a02a35392a5",
+            "origin": "https://my-blog-2.herokuapp.com/service/posts/36e3f299-1976-44c6-9324-6a02a35392a5",
+            "description": "from 2ndJackson2",
+            "contentType": "text/plain",
+            "content": "from 2ndJackson2",
+            "author": {
+                "id": "6f010c3a-5bd2-408f-925c-8a95e972105f",
+                "displayName": "2ndJackson2",
+                "url": "https://my-blog-2.herokuapp.com/service/author/6f010c3a-5bd2-408f-925c-8a95e972105f",
+                "host": "https://my-blog-2.herokuapp.com/",
                 "github": null
             },
             "categories": "test",
-            "count": 2,
+            "count": 1,
             "size": 50,
-            "next": "http://localhost:8000/service/posts/61a20a9f-9644-42be-9b99-e21c327d4c85/comments",
+            "next": "https://my-blog-2.herokuapp.com/service/posts/36e3f299-1976-44c6-9324-6a02a35392a5/comments",
             "comments": [
                 {
-                    "id": "3e9775e7-9d33-4493-8e85-4bbb5e9197e7",
+                    "id": "416bbfe1-c182-4d61-9449-2eeb3da8fb94",
                     "author": {
-                        "id": "87d26643-2eb5-41b6-a87c-b82885f665b9",
-                        "displayName": "test20",
-                        "url": "http://localhost:8000/service/author/87d26643-2eb5-41b6-a87c-b82885f665b9",
-                        "host": "http://localhost:8000",
-                        "github": null
+                        "id": "902f61fd-9513-49cf-9722-17d40230976d",
+                        "displayName": "Jackson2",
+                        "url": "https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d",
+                        "host": "https://myblog-cool.herokuapp.com/",
+                        "github": "https://github.com/Zhipeng-Chang/"
                     },
-                    "postid": "61a20a9f-9644-42be-9b99-e21c327d4c85",
-                    "comment": "wow",
+                    "postid": "36e3f299-1976-44c6-9324-6a02a35392a5",
+                    "comment": "Test from command line",
                     "contentType": "text/plain",
-                    "published": "2019-03-11T21:03:51.913707-06:00"
-                },
+                    "published": "2019-04-03T21:24:32.024652-06:00"
+                }
+            ],
+            "published": "2019-04-03T19:43:26.471257-06:00",
+            "id": "36e3f299-1976-44c6-9324-6a02a35392a5",
+            "visibility": "PUBLIC",
+            "visibleTo": "null",
+            "unlisted": false
+        },
                 ....
 ```
 ### Make a new post
