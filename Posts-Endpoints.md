@@ -96,6 +96,8 @@ POST http://localhost:8000/service/posts/
     "success": true,
     "message": "Post Added"
 }
+
+#400 Bad request
 ```
 
 # Endpoint: /service/posts/{postid}/
