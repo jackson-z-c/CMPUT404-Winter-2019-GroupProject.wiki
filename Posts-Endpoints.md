@@ -101,7 +101,7 @@ POST http://localhost:8000/service/posts/
 ```
 
 # Endpoint: /service/posts/{postid}/
-## Method: GET,PUT,DELETE
+## Method: GET,POST,PUT,DELETE
 ### Get/Update/Delete a specific post
 ```
 GET http://localhost:8000/service/posts/9fb6cfb4-1768-4265-9150-1b73fe0daae5
@@ -131,6 +131,52 @@ GET http://localhost:8000/service/posts/9fb6cfb4-1768-4265-9150-1b73fe0daae5
   "visibleTo": "",
   "unlisted": false
 }
+```
+```
+POST https://myblog-3.herokuapp.com/service/posts/9323519c-22df-4cfc-b1ab-3b0aa05d677f/
+{
+	"query":"getPost",
+	"postid":"9323519c-22df-4cfc-b1ab-3b0aa05d677f",
+	"url":"https://myblog-3.herokuapp.com/service/posts/9323519c-22df-4cfc-b1ab-3b0aa05d677f",
+ 	"author":{ 
+		"id":"https://myblog-5.herokuapp.com/author/d4385fe0-3dde-4694-8b74-15c7b176b8cb",
+		"host":"https://myblog-5.herokuapp.com/",
+		"displayName":"3rdTianyi",
+		"url":"https://myblog-5.herokuapp.com/author/d4385fe0-3dde-4694-8b74-15c7b176b8cb",
+		"github": ""
+ 	},
+ 	"friends":[
+		"https://myblog-4.herokuapp.com/author/fccc370e-39b7-47cf-acf3-6fd15d0cf7c5"
+	]
+}
+
+# Response 200 OK:
+{
+    "title": "Tianyi FOAF",
+    "source": "https://myblog-3.herokuapp.com/service/posts/9323519c-22df-4cfc-b1ab-3b0aa05d677f",
+    "origin": "https://myblog-3.herokuapp.com/service/posts/9323519c-22df-4cfc-b1ab-3b0aa05d677f",
+    "description": "Tianyi FOaf",
+    "contentType": "text/plain",
+    "content": "Tianyi FOAF",
+    "author": {
+        "id": "1e75dd79-0aed-4ecf-af98-97670858913f",
+        "displayName": "Tianyi",
+        "url": "https://myblog-3.herokuapp.com/service/author/1e75dd79-0aed-4ecf-af98-97670858913f",
+        "host": "https://myblog-3.herokuapp.com/",
+        "github": null
+    },
+    "categories": "test",
+    "count": 0,
+    "size": 50,
+    "next": "https://myblog-3.herokuapp.com/service/posts/9323519c-22df-4cfc-b1ab-3b0aa05d677f/comments",
+    "comments": [],
+    "published": "2019-04-04T12:15:46.275203-06:00",
+    "id": "9323519c-22df-4cfc-b1ab-3b0aa05d677f",
+    "visibility": "FOAF",
+    "visibleTo": "null",
+    "unlisted": false
+}
+
 ```
 ```
 PUT http://localhost:8000/service/posts/37847751-5341-4cb8-8a87-8077a733ee95
