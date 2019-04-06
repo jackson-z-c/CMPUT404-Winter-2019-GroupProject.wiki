@@ -101,8 +101,8 @@ POST http://localhost:8000/service/posts/
 ```
 
 # Endpoint: /service/posts/{postid}/
-## Method: GET,POST,PUT,DELETE
-### Get/Update/Delete a specific post
+## Method: GET,POST
+### Get a specific post
 ```
 GET http://localhost:8000/service/posts/9fb6cfb4-1768-4265-9150-1b73fe0daae5
 
@@ -132,10 +132,9 @@ GET http://localhost:8000/service/posts/9fb6cfb4-1768-4265-9150-1b73fe0daae5
   "unlisted": false
 }
 ```
-```
-# This is needed for FOAF calls, it asks the other server to decide to send us a
-# post or not based on friends.
 
+### This is needed for FOAF calls, it asks the other server to decide to send us post or not based on friends.
+```
 POST https://myblog-3.herokuapp.com/service/posts/9323519c-22df-4cfc-b1ab-3b0aa05d677f/
 {
 	"query":"getPost",
@@ -181,55 +180,7 @@ POST https://myblog-3.herokuapp.com/service/posts/9323519c-22df-4cfc-b1ab-3b0aa0
 }
 
 ```
-```
-PUT http://localhost:8000/service/posts/37847751-5341-4cb8-8a87-8077a733ee95
 
-{
-    "title": "testing PUT",
-    "source": "http://localhost:8000/posts/37847751-5341-4cb8-8a87-8077a733ee95",
-    "origin": "http://localhost:8000/posts/37847751-5341-4cb8-8a87-8077a733ee95",
-    "description": "test",
-    "contentType": "text/plain",
-    "content": "testing PUT",
-    "author": {
-        "id": "e97c4520-5027-4bc5-b81c-1f43276a650e",
-        "displayName": "test3",
-        "url": "2019-02-21 05:45:11.515561+00:00/service/author/e97c4520-5027-4bc5-b81c-1f43276a650e",
-        "host": "2019-02-21 05:45:11.515561+00:00",
-        "github": null
-    },
-    "categories": "",
-    "count": 1,
-    "size": 50,
-    "next": "http://localhost:8000/posts/37847751-5341-4cb8-8a87-8077a733ee95/comments",
-    "comments": [
-        {
-            "id": "624df99f-9d6a-4534-b7d4-40d6941e2fca",
-            "author": {
-                "id": "4905ede0-3ace-4ca8-b7f0-e5ae85b53f9a",
-                "displayName": "test11",
-                "url": "/signup//service/author/4905ede0-3ace-4ca8-b7f0-e5ae85b53f9a",
-                "host": "/signup/",
-                "github": null
-            },
-            "postid": "37847751-5341-4cb8-8a87-8077a733ee95",
-            "comment": "test comment",
-            "contentType": "text/plain",
-            "published": "2019-02-21T12:29:18.107671-07:00"
-        }
-    ],
-    "published": "2019-02-21T12:28:15.525361-07:00",
-    "postid": "37847751-5341-4cb8-8a87-8077a733ee95",
-    "visibility": "PUBLIC",
-    "visibleTo": "",
-    "unlisted": false
-}
-```
-```
-DELETE http://localhost:8000/service/posts/37847751-5341-4cb8-8a87-8077a733ee95
-
-Success deleted
-```
 # Endpoint: /service/author/posts/
 ## Method: GET
 ### Posts that are visible to the currently authenticated user
