@@ -39,7 +39,7 @@
 * ✔️ As a server admin, images can be hosted on my server.
 * ✔️ As an author, posts I create be private to me
 * ✔️ As an author, posts I create be private to another author
-**(note: authors can only choose an author from their friends' list, if they unfriend later on, the private post will not be available. e.g. A and B are friends, B made a private post to A, A should be able to see the private post from B. If later on, B unfriend with A, then A wouldn't be able to see the post even if it private to A since they are not friends anymore)**
+**(note: authors can only choose an author from their friends' list, if they unfriend later on, the private post will not be available. e.g. A and B are friends, B made a private post to A, A should be able to see the private post from B. If later on, B unfriend with A, then A wouldn't be able to see the post even if the post private to A .)**
 * ✔️ As an author, posts I create be private to my friends
 * ✔️ As an author, posts I create be private to friends of friends
 * ✔️ As an author, posts I create be private to only friends on my host
