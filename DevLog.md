@@ -80,4 +80,4 @@
 * ✔️ As a server admin, I can limit nodes connecting to me via authentication.
 * ✔️ As a server admin, node to node connections can be authenticated with HTTP Basic Auth
 * ✔️ As a server admin, I can disable the node to node interfaces for connections that are not authenticated!
-* ✔️ As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
+* ✔️ As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images) **(note: the URL of an unlisted post is in the patter of https://server_name/service/postdetails/{postid}/. e.g if a user from myblog-cool.herokuapp.com created an unlisted post (5eeddb7f-dd7a-4f07-a28b-7eb21dd7bb53) for another author on the same server, the sharing URL will be https://myblog-cool.herokuapp.com/service/postdetails/5eeddb7f-dd7a-4f07-a28b-7eb21dd7bb53/. If the unlisted post is for an author from my-blog-2.herokuapp.com, the sharing URL should be https://my-blog-2.herokuapp.com/service/postdetails/5eeddb7f-dd7a-4f07-a28b-7eb21dd7bb53/)**
