@@ -2,7 +2,7 @@
 ## Method: GET,PUT, DELETE
 ### Profile API calls
 ```
-GET "https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d/" 
+GET https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d/
 
 {
     "id": "902f61fd-9513-49cf-9722-17d40230976d",
