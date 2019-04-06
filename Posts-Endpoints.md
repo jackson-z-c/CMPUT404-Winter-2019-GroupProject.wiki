@@ -78,11 +78,11 @@ GET https://myblog-cool.herokuapp.com/service/posts/
 ```
 ### Make a new post
 ```
-POST http://localhost:8000/service/posts/
+POST https://myblog-cool.herokuapp.com/service/posts/
 
     {
-        "title": "test Feb 26 test2",
-        "content": "test1 content",
+        "title": "Test post endpoint",
+        "content": "Test post endpoint",
         "contentType": "text/plain",
         "visibility": "PUBLIC",
         "categories":"testing",
@@ -104,32 +104,32 @@ POST http://localhost:8000/service/posts/
 ## Method: GET,POST
 ### Get a specific post
 ```
-GET http://localhost:8000/service/posts/9fb6cfb4-1768-4265-9150-1b73fe0daae5
+GET https://myblog-cool.herokuapp.com/service/posts/888fe98d-a3d6-45e8-aecc-ea6f4eed4c55/
 
 {
-  "title": "test post",
-  "source": null,
-  "origin": null,
-  "description": "testing description",
-  "contentType": "text/plain",
-  "content": "testing content",
-  "author": {
-    "id": "f8637b06-10db-4b0c-be24-5e258bfcd4c4",
-    "displayName": "test1",
-    "url": "https://myblog-cool.herokuapp.com/service/author/f8637b06-10db-4b0c-be24-5e258bfcd4c4",
-    "host": "https://myblog-cool.herokuapp.com",
-    "github": null
-  },
-  "categories": "testing",
-  "count": 0,
-  "size": 50,
-  "next": null,
-  "comments": [],
-  "published": "2019-02-26T19:05:44.002215-07:00",
-  "postid": "9fb6cfb4-1768-4265-9150-1b73fe0daae5",
-  "visibility": "PUBLIC",
-  "visibleTo": "",
-  "unlisted": false
+    "title": "Test post endpoint",
+    "source": "https://myblog-cool.herokuapp.com/service/posts/888fe98d-a3d6-45e8-aecc-ea6f4eed4c55",
+    "origin": "https://myblog-cool.herokuapp.com/service/posts/888fe98d-a3d6-45e8-aecc-ea6f4eed4c55",
+    "description": "test",
+    "contentType": "text/plain",
+    "content": "Test post endpoint",
+    "author": {
+        "id": "902f61fd-9513-49cf-9722-17d40230976d",
+        "displayName": "Jackson2",
+        "url": "https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d",
+        "host": "https://myblog-cool.herokuapp.com/",
+        "github": "https://github.com/Zhipeng-Chang/"
+    },
+    "categories": "testing",
+    "count": 0,
+    "size": 50,
+    "next": "https://myblog-cool.herokuapp.com/service/posts/888fe98d-a3d6-45e8-aecc-ea6f4eed4c55/comments",
+    "comments": [],
+    "published": "2019-04-06T16:40:20.101910-06:00",
+    "id": "888fe98d-a3d6-45e8-aecc-ea6f4eed4c55",
+    "visibility": "PUBLIC",
+    "visibleTo": null,
+    "unlisted": false
 }
 ```
 
@@ -185,77 +185,129 @@ POST https://myblog-3.herokuapp.com/service/posts/9323519c-22df-4cfc-b1ab-3b0aa0
 ## Method: GET
 ### Posts that are visible to the currently authenticated user
 ```
-GET "https://myblog-cool.herokuapp.com/service/author/posts/"
+GET https://myblog-cool.herokuapp.com/service/author/posts/
+(You need "X-UUID" if you request from a remote node)
 
 {
     "query": "posts",
-    "count": 1,
+    "count": 54,
     "size": 50,
+    "next": "https://myblog-cool.herokuapp.com/service/author/posts/?page=2",
     "posts": [
         {
-            "title": "test post",
-            "source": null,
-            "origin": null,
-            "description": "testing description",
+            "title": "Test post endpoint",
+            "source": "https://myblog-cool.herokuapp.com/service/posts/888fe98d-a3d6-45e8-aecc-ea6f4eed4c55",
+            "origin": "https://myblog-cool.herokuapp.com/service/posts/888fe98d-a3d6-45e8-aecc-ea6f4eed4c55",
+            "description": "test",
             "contentType": "text/plain",
-            "content": "testing content",
+            "content": "Test post endpoint",
             "author": {
-                "id": "f8637b06-10db-4b0c-be24-5e258bfcd4c4",
-                "displayName": "test1",
-                "url": "https://myblog-cool.herokuapp.com/service/author/f8637b06-10db-4b0c-be24-5e258bfcd4c4",
-                "host": "https://myblog-cool.herokuapp.com",
-                "github": null
+                "id": "902f61fd-9513-49cf-9722-17d40230976d",
+                "displayName": "Jackson2",
+                "url": "https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d",
+                "host": "https://myblog-cool.herokuapp.com/",
+                "github": "https://github.com/Zhipeng-Chang/"
             },
             "categories": "testing",
             "count": 0,
             "size": 50,
-            "next": null,
+            "next": "https://myblog-cool.herokuapp.com/service/posts/888fe98d-a3d6-45e8-aecc-ea6f4eed4c55/comments",
             "comments": [],
-            "published": "2019-02-26T19:05:44.002215-07:00",
-            "postid": "9fb6cfb4-1768-4265-9150-1b73fe0daae5",
+            "published": "2019-04-06T16:40:20.101910-06:00",
+            "id": "888fe98d-a3d6-45e8-aecc-ea6f4eed4c55",
             "visibility": "PUBLIC",
-            "visibleTo": "",
+            "visibleTo": null,
             "unlisted": false
-        }
-    ]
-}
+        },
+        {
+            "title": "Allison - empty post!",
+            "source": "https://dispersal-app.herokuapp.com/service/posts/ece381c6-74ec-4400-a944-b35b870c07cf",
+            "origin": "https://dispersal-app.herokuapp.com/posts/ece381c6-74ec-4400-a944-b35b870c07cf",
+            "description": "Nada",
+            "contentType": "text/plain",
+            "content": "DONUTS FOR EVERYONE",
+            "author": {
+                "id": "23f0d161-55c0-4937-a5ad-464ab425d67d",
+                "displayName": "waveAwesome",
+                "url": "https://dispersal-app.herokuapp.com/service/author/23f0d161-55c0-4937-a5ad-464ab425d67d",
+                "host": "https://dispersal-app.herokuapp.com/",
+                "github": null
+            },
+            "categories": "[]",
+            "count": 0,
+            "size": 50,
+            "next": "https://dispersal-app.herokuapp.com/posts/ece381c6-74ec-4400-a944-b35b870c07cf/comments",
+            "comments": [],
+            "published": "2019-04-06T16:12:55.896420-06:00",
+            "id": "ece381c6-74ec-4400-a944-b35b870c07cf",
+            "visibility": "PUBLIC",
+            "visibleTo": "[]",
+            "unlisted": false
+        },
+        ...
 ```
 #  Endpoint: /service/author/{user_id}/posts/
 ## Method: GET
 ### Get all visible posts from {user_id} to current user
 ```
-GET "https://myblog-cool.herokuapp.com/service/author/9fb6cfb4-1768-4265-9150-1b73fe0daae5/posts/" 
+GET https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d/posts/
 
 {
   "query": "posts",
-  "count": 1,
+  "count": 4,
   "size": 50,
   "posts": [
-    {
-      "title": "test post",
-      "source": null,
-      "origin": null,
-      "description": "testing description",
-      "contentType": "text/plain",
-      "content": "testing content",
-      "author": {
-        "id": "f8637b06-10db-4b0c-be24-5e258bfcd4c4",
-        "displayName": "test1",
-        "url": "https://myblog-cool.herokuapp.com/service/author/f8637b06-10db-4b0c-be24-5e258bfcd4c4",
-        "host": "https://myblog-cool.herokuapp.com",
-        "github": null
-      },
-      "categories": "testing",
-      "count": 0,
-      "size": 50,
-      "next": null,
-      "comments": [],
-      "published": "2019-02-26T19:05:44.002215-07:00",
-      "postid": "9fb6cfb4-1768-4265-9150-1b73fe0daae5",
-      "visibility": "PUBLIC",
-      "visibleTo": "",
-      "unlisted": false
-    }
+        {
+            "title": "Hi This is Jackson from Heroku markdown!",
+            "source": "https://myblog-cool.herokuapp.com/service/posts/095cada1-d2e6-4493-aa16-296bfefe93c0",
+            "origin": "https://myblog-cool.herokuapp.com/service/posts/095cada1-d2e6-4493-aa16-296bfefe93c0",
+            "description": "test",
+            "contentType": "text/markdown",
+            "content": "<h1>I love 404</h1>\n<h2>Hhahaha</h2>\n<h3>hahahaha</h3>",
+            "author": {
+                "id": "902f61fd-9513-49cf-9722-17d40230976d",
+                "displayName": "Jackson2",
+                "url": "https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d",
+                "host": "https://myblog-cool.herokuapp.com/",
+                "github": "https://github.com/Zhipeng-Chang/"
+            },
+            "categories": "test",
+            "count": 0,
+            "size": 50,
+            "next": "https://myblog-cool.herokuapp.com/service/posts/095cada1-d2e6-4493-aa16-296bfefe93c0/comments",
+            "comments": [],
+            "published": "2019-04-06T15:00:21.244299-06:00",
+            "id": "095cada1-d2e6-4493-aa16-296bfefe93c0",
+            "visibility": "PUBLIC",
+            "visibleTo": "null",
+            "unlisted": false
+        },
+        {
+            "title": "Hi This is Jackson from Heroku!",
+            "source": "https://myblog-cool.herokuapp.com/service/posts/693994ce-ccae-4bcf-9747-80d672e92fe1",
+            "origin": "https://myblog-cool.herokuapp.com/service/posts/693994ce-ccae-4bcf-9747-80d672e92fe1",
+            "description": "Hi This is Jackson from Heroku!",
+            "contentType": "text/plain",
+            "content": "Hi This is Jackson from Heroku!",
+            "author": {
+                "id": "902f61fd-9513-49cf-9722-17d40230976d",
+                "displayName": "Jackson2",
+                "url": "https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d",
+                "host": "https://myblog-cool.herokuapp.com/",
+                "github": "https://github.com/Zhipeng-Chang/"
+            },
+            "categories": "Hi This is Jackson from Heroku!",
+            "count": 0,
+            "size": 50,
+            "next": "https://myblog-cool.herokuapp.com/service/posts/693994ce-ccae-4bcf-9747-80d672e92fe1/comments",
+            "comments": [],
+            "published": "2019-04-06T14:59:32.062907-06:00",
+            "id": "693994ce-ccae-4bcf-9747-80d672e92fe1",
+            "visibility": "PUBLIC",
+            "visibleTo": "null",
+            "unlisted": false
+        }
+        ...
   ]
 }
 ```
