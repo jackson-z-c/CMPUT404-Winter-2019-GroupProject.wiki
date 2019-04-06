@@ -32,6 +32,8 @@
 * POST http://service/author/{authorid}/friends **Done! 100% works**
 
 ## Apr 3 by Jackson:
+* All public endpoints should be done, please follow the documentation to use them
+
 ### ("✔️" means the user story has been implemented)
 
 * ✔️ As an author, I want to make posts.
