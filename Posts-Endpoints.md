@@ -258,31 +258,6 @@ GET https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d
   "size": 50,
   "posts": [
         {
-            "title": "Hi This is Jackson from Heroku markdown!",
-            "source": "https://myblog-cool.herokuapp.com/service/posts/095cada1-d2e6-4493-aa16-296bfefe93c0",
-            "origin": "https://myblog-cool.herokuapp.com/service/posts/095cada1-d2e6-4493-aa16-296bfefe93c0",
-            "description": "test",
-            "contentType": "text/markdown",
-            "content": "<h1>I love 404</h1>\n<h2>Hhahaha</h2>\n<h3>hahahaha</h3>",
-            "author": {
-                "id": "902f61fd-9513-49cf-9722-17d40230976d",
-                "displayName": "Jackson2",
-                "url": "https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d40230976d",
-                "host": "https://myblog-cool.herokuapp.com/",
-                "github": "https://github.com/Zhipeng-Chang/"
-            },
-            "categories": "test",
-            "count": 0,
-            "size": 50,
-            "next": "https://myblog-cool.herokuapp.com/service/posts/095cada1-d2e6-4493-aa16-296bfefe93c0/comments",
-            "comments": [],
-            "published": "2019-04-06T15:00:21.244299-06:00",
-            "id": "095cada1-d2e6-4493-aa16-296bfefe93c0",
-            "visibility": "PUBLIC",
-            "visibleTo": "null",
-            "unlisted": false
-        },
-        {
             "title": "Hi This is Jackson from Heroku!",
             "source": "https://myblog-cool.herokuapp.com/service/posts/693994ce-ccae-4bcf-9747-80d672e92fe1",
             "origin": "https://myblog-cool.herokuapp.com/service/posts/693994ce-ccae-4bcf-9747-80d672e92fe1",
@@ -306,7 +281,7 @@ GET https://myblog-cool.herokuapp.com/service/author/902f61fd-9513-49cf-9722-17d
             "visibility": "PUBLIC",
             "visibleTo": "null",
             "unlisted": false
-        }
+        },
         ...
   ]
 }
