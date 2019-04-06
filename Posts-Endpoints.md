@@ -133,6 +133,9 @@ GET http://localhost:8000/service/posts/9fb6cfb4-1768-4265-9150-1b73fe0daae5
 }
 ```
 ```
+# This is needed for FOAF calls, it asks the other server to decide to send us a
+# post or not based on friends.
+
 POST https://myblog-3.herokuapp.com/service/posts/9323519c-22df-4cfc-b1ab-3b0aa05d677f/
 {
 	"query":"getPost",
