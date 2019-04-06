@@ -102,7 +102,7 @@ POST https://myblog-cool.herokuapp.com/service/posts/
 
 # Endpoint: /service/posts/{postid}/
 ## Method: GET,POST
-### Get a specific post
+### Get a specific post with post id
 ```
 GET https://myblog-cool.herokuapp.com/service/posts/888fe98d-a3d6-45e8-aecc-ea6f4eed4c55/
 
