@@ -1,5 +1,5 @@
-In our project, AJAX are used in making GET/POST/PUT/DELETE requests from frontend to backend.
-# GET Request AJAX Example
+##In our project, AJAX are used in making GET/POST/PUT/DELETE requests from frontend to backend.
+### GET Request AJAX Example
 ```
 function getFR_List(url){
     return fetch(url,{
@@ -15,7 +15,7 @@ function getFR_List(url){
     }).then(response => response.json());
 }
 ```
-# POST Request AJAX Example
+### POST Request AJAX Example
 ```
 function sendFollowRequest(author_id,author_host,author_name,author_url,currentUserName,currentUserID){
     let host = get_host();
@@ -57,5 +57,68 @@ function sendFollowRequest(author_id,author_host,author_name,author_url,currentU
            alert("Something went wrong: " +  response.status);
         }
     })
+}
+```
+### PUT request AJAX Example
+```
+function sendFRrequest(fr_id,status){
+    let change_status_form = {
+        'id':fr_id,
+        'status':status
+    }
+    let body = JSON.stringify(change_status_form);
+    let url = "/service/friendrequest/";
+    return fetch(url,{
+        method:"PUT",
+        mode:"cors",
+        cache:"no-cache",
+        credentials: "same-origin",
+        body:body,
+        headers:{
+            "Content-Type":"application/json",
+            "x-csrftoken":csrf_token
+        },
+        redirect: "follow",
+        referrer: "no-referrer",
+    })
+    .then(response => {
+        if (response.status === 200)
+        {
+            window.location.replace(get_host()+"service/myfriendslist/");
+        }
+        else
+        {
+            alert("Something went wrong: " +  response.status);
+        }
+    });
+}
+```
+# DELETE request AJAX Example
+```
+function sendUnFriendRequest(author_id){
+    let url = '/service/unfriend/'+author_id+'/';
+    return fetch(url,{
+        method:"delete",
+        mode:"cors",
+        cache:"no-cache",
+        credentials:"same-origin",
+        headers:{
+            "Content-Type":"application/json;charset=utf-8",
+            "Accept": "application/json",
+            "x-csrftoken":csrf_token,
+        },
+        redirect:"follow",
+        referrer:"no-referrer",
+    })
+    .then(response => {
+        if (response.status === 200) 
+        { 
+            document.location.reload(true); 
+        } 
+        else 
+        {
+            alert("Something went wrong: " +  response.status);
+        }
+    }); 
 }
 ```
