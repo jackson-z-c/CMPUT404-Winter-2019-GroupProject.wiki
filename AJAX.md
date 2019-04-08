@@ -1,6 +1,6 @@
 In our project, AJAX are used in making GET/POST/PUT/DELETE requests from frontend to backend.
 We also use AJAX in notification.
-##Notification using jQuery
+## Notification using jQuery
 ```
 function getFriendReuqest(){
     $.ajax({
