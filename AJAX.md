@@ -24,7 +24,6 @@ $(document).ready(function(){
     setTimeout(getFriendReuqest,0)
 });
 ```
-```
 ## GET Request AJAX Example
 ```
 function getFR_List(url){
