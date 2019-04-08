@@ -1,5 +1,4 @@
 In our project, AJAX are used in making GET/POST/PUT/DELETE requests from frontend to backend.
-```
 We also use AJAX in notification 
 ```
 function getFriendReuqest(){
@@ -24,6 +23,7 @@ function getFriendReuqest(){
 $(document).ready(function(){
     setTimeout(getFriendReuqest,0)
 });
+```
 ```
 ## GET Request AJAX Example
 ```
