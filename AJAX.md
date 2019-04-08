@@ -1,5 +1,5 @@
-##In our project, AJAX are used in making GET/POST/PUT/DELETE requests from frontend to backend.
-### GET Request AJAX Example
+#In our project, AJAX are used in making GET/POST/PUT/DELETE requests from frontend to backend.
+## GET Request AJAX Example
 ```
 function getFR_List(url){
     return fetch(url,{
@@ -15,7 +15,7 @@ function getFR_List(url){
     }).then(response => response.json());
 }
 ```
-### POST Request AJAX Example
+## POST Request AJAX Example
 ```
 function sendFollowRequest(author_id,author_host,author_name,author_url,currentUserName,currentUserID){
     let host = get_host();
@@ -59,7 +59,7 @@ function sendFollowRequest(author_id,author_host,author_name,author_url,currentU
     })
 }
 ```
-### PUT request AJAX Example
+## PUT request AJAX Example
 ```
 function sendFRrequest(fr_id,status){
     let change_status_form = {
@@ -93,7 +93,7 @@ function sendFRrequest(fr_id,status){
     });
 }
 ```
-# DELETE request AJAX Example
+## DELETE request AJAX Example
 ```
 function sendUnFriendRequest(author_id){
     let url = '/service/unfriend/'+author_id+'/';
