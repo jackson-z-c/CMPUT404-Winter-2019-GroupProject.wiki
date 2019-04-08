@@ -19,7 +19,7 @@ POST https://my-blog-2.herokuapp.com/service/author/6f010c3a-5bd2-408f-925c-8a95
 
 {
     "query":"friends",
-    "author":"http://localhost:8000/service/author/e97c4520-5027-4bc5-b81c-1f43276a650e",
+    "author":"https://my-blog-2.herokuapp.com/service/author/6f010c3a-5bd2-408f-925c-8a95e972105f",
     "authors": [
         "http127.0.0.1:8000/service/author/d2dd9d8d-0fb2-4041-9f7a-287e8044a5fd",
         "localhost:8000/service/author/3b368f0a-0f18-405e-b57a-78489dfd5fcd",
