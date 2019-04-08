@@ -1,4 +1,30 @@
-#In our project, AJAX are used in making GET/POST/PUT/DELETE requests from frontend to backend.
+In our project, AJAX are used in making GET/POST/PUT/DELETE requests from frontend to backend.
+```
+We also use AJAX in notification 
+```
+function getFriendReuqest(){
+    $.ajax({
+        url:"/service/friendrequest/",
+        type:"get",
+        success:function(data){
+            let reqeustNum =  data.length;
+            let fRsign = document.querySelector('#FR');
+            fRsign.innerHTML = reqeustNum;
+
+        },
+        complete:function(data){
+            setTimeout(getFriendReuqest,30000); // Pulling every 300 secs
+        },
+        error:function(){
+            console.log('error');
+        }
+    });
+}
+
+$(document).ready(function(){
+    setTimeout(getFriendReuqest,0)
+});
+```
 ## GET Request AJAX Example
 ```
 function getFR_List(url){
