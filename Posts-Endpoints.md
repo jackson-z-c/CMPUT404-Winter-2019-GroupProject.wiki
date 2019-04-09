@@ -183,7 +183,9 @@ POST https://myblog-3.herokuapp.com/service/posts/9323519c-22df-4cfc-b1ab-3b0aa0
 
 # Endpoint: /service/author/posts/
 ## Method: GET
-### Posts that are visible to the currently authenticated user(Please note that if you are requesting as an author from my server, you will get posts from my server and remote servers. Otherwise, if you are requesting on behalf of a remote node, you will only get posts from my server.)
+### Posts that are visible to the currently authenticated user
+
+### (Please note that if you are requesting as an author from my server, you will get posts from my server and remote servers. Otherwise, if you are requesting on behalf of a remote node, you will only get posts from my server.)
 ```
 GET https://myblog-cool.herokuapp.com/service/author/posts/
 (You need "X-UUID" if you request from a remote node)
