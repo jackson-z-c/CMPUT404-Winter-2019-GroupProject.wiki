@@ -2,4 +2,4 @@
 
 * ## Please check the sidebar for all endpoints available right now!
 
-* ### Final mark for the project: 31/32!🥳
+* ### Final mark for the project: 31(7+5+19)/32!🥳
